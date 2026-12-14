@@ -8,7 +8,10 @@ Generic libRaft (GlibRaft) is an open-source, embeddable C library implementing 
 
 It is derived from the libraft project originally developed by Canonical and subsequently maintained by the Cowsql project.
 
-Generic libRaft extends that foundation to better support applications managing large persistent state machines, particularly applications where snapshot generation, metadata recovery and storage operations must coexist with ongoing consensus activity.
+
+Why call it Generic? Well, it is used in a storage system and was made to work with other consensus systems. It's not just a theoretical academic endeavor. It's been tested and changed using a continuation of the prior API that can act as a plug-in library for any generic state machine system.
+
+Generic libRaft extends that Cowsql foundation to better support applications managing large persistent state machines, particularly applications where snapshot generation, metadata recovery and storage operations must coexist with ongoing consensus activity.
 
 Its primary objectives are:
 
